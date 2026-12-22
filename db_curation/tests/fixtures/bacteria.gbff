@@ -1,0 +1,32 @@
+LOCUS       NR_000001                 12 bp    rRNA    linear   BCT 01-JAN-2026
+DEFINITION  Fixture bacterium strain A 16S ribosomal RNA, partial sequence.
+ACCESSION   NR_000001
+VERSION     NR_000001.2
+KEYWORDS    .
+SOURCE      Fixture bacterium
+  ORGANISM  Fixture bacterium
+            Bacteria.
+FEATURES             Location/Qualifiers
+     source          1..12
+                     /organism="Fixture bacterium"
+                     /mol_type="rRNA"
+                     /db_xref="taxon:123"
+ORIGIN
+        1 acgtnryswkmb
+//
+LOCUS       NR_000002                 12 bp    rRNA    linear   BCT 01-JAN-2026
+DEFINITION  Fixture bacterium strain B 16S ribosomal RNA, partial sequence.
+ACCESSION   NR_000002
+VERSION     NR_000002.1
+KEYWORDS    .
+SOURCE      Fixture bacterium
+  ORGANISM  Fixture bacterium
+            Bacteria.
+FEATURES             Location/Qualifiers
+     source          1..12
+                     /organism="Fixture bacterium"
+                     /mol_type="rRNA"
+                     /db_xref="taxon:123"
+ORIGIN
+        1 acgtnryswkmb
+//

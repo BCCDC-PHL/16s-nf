@@ -25,6 +25,8 @@ silva,SSURef_NR99_tax_silva_trunc,/path/to/silva/2020-08-24_138.1_SSURef_NR99_ta
 ...etc
 ```
 
+To build a new version of the NCBI 16S database (`16s-ncbi`), follow [`db_curation/README.md`](db_curation/README.md).
+
 The pipeline also assumes that there is a `metadata.json` file alongside the database files
 
 ```

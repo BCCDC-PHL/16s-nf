@@ -1,0 +1,16 @@
+LOCUS       NR_000003                  8 bp    rRNA    linear   BCT 01-JAN-2026
+DEFINITION  Fixture archaeon 16S ribosomal RNA, partial sequence.
+ACCESSION   NR_000003
+VERSION     NR_000003.3
+KEYWORDS    .
+SOURCE      Fixture archaeon
+  ORGANISM  Fixture archaeon
+            Archaea.
+FEATURES             Location/Qualifiers
+     source          1..8
+                     /organism="Fixture archaeon"
+                     /mol_type="rRNA"
+                     /db_xref="taxon:456"
+ORIGIN
+        1 ggccnnat
+//
